@@ -1,0 +1,1 @@
+_Found a bug? Please document it in [issues](https://github.com/DerekChives/ScarkGame/issues)_
