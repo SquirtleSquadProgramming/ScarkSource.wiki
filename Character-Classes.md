@@ -1,6 +1,6 @@
 # Character Classes
-### In scark, you choose a character from the following and play through the game with varied gameplay depending on the chosen class.
-
+### In Scark, you choose a character from the following and play through the game with varied gameplay depending on the chosen class.
+During the campaign, you select your class from the trainer before entering the island of Scark. You may not change your class after this.
 ***
 
 ### **Undefined** _[Non-Playable]_ `ID: 0`
