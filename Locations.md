@@ -6,7 +6,7 @@ A location found during Character Creation.<br>
 ##### Inhabitants:
 * The King
 * The Executioner
-* Lord Farquad (Briefly)
+* Lord Wakeheart (Briefly)
 * Townsfolk
 * The Player<br>
 
